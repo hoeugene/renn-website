@@ -22,6 +22,15 @@ function render(lang) {
     const map = { sample2: "sample", gotTitle: "gotIt", gotBody: "gotBody", propertyLabel: "property", emailLabel: "email", submit: "sample" };
     set(id, c[map[id] || id]);
   });
+  const title = $("#heroTitle");
+  title.innerHTML = "";
+  c.heroTitle.split(/(?<=[。.])\s*/).filter(Boolean).forEach((line) => {
+    const span = document.createElement("span");
+    span.style.display = "block";
+    span.textContent = line;
+    title.append(span);
+  });
+  list($("#heroPoints"), c.heroPoints);
   list($("#pairPoints"), c.pairPoints);
   list($("#hotelPoints"), c.hotelPoints, "dot");
   $("#cuts").innerHTML = c.cuts.map(([t, d]) => `<article class="card"><h3>${t}</h3><p>${d}</p></article>`).join("");

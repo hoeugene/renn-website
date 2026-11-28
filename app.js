@@ -18,7 +18,7 @@ function render(lang) {
   document.documentElement.lang = lang === "zh-CN" ? "zh-Hans" : lang === "zh-HK" ? "zh-Hant-HK" : "en";
   localStorage.setItem("renn-lang", lang);
   const set = (id, text) => { const n = document.getElementById(id); if (n) n.textContent = text; };
-  ["navSlipper","navFoot","navMat","navAbout","sample","sample2","heroKicker","heroTitle","heroBody","heroCarbon","outKicker","outTitle","softKicker","softTitle","softBody","carbonKicker","carbonTitle","carbonBody","carbonUnit","carbonScale","hotelKicker","hotelTitle","matKicker","matTitle","matNote","aboutKicker","aboutTitle","aboutBody","sampleKicker","sampleTitle","sampleBody","gotTitle","gotBody","propertyLabel","emailLabel","elseLabel","optional","footer","submit"].forEach((id) => {
+  ["navSlipper","navFoot","navMat","navAbout","sample","sample2","heroKicker","heroTitle","heroBody","heroCarbon","outKicker","outTitle","softKicker","softTitle","softBody","carbonKicker","carbonTitle","carbonBody","carbonUnit","carbonScale","hotelKicker","hotelTitle","matKicker","matTitle","matNote","aboutKicker","aboutLead","aboutBody","sampleKicker","sampleTitle","sampleBody","gotTitle","gotBody","propertyLabel","emailLabel","elseLabel","optional","footer","submit"].forEach((id) => {
     const map = { sample2: "sample", gotTitle: "gotIt", gotBody: "gotBody", propertyLabel: "property", emailLabel: "email", submit: "sample" };
     set(id, c[map[id] || id]);
   });
@@ -31,6 +31,8 @@ function render(lang) {
     </li>`).join("");
   $("#cuts").innerHTML = c.cuts.map(([t, d]) => `<article class="card"><h3>${t}</h3><p>${d}</p></article>`).join("");
   $("#specs").innerHTML = c.specs.map(([k, v]) => `<div class="spec"><dt>${k}</dt><dd>${v}</dd></div>`).join("");
+  $("#aboutRoles").innerHTML = c.roles.map((role) => `<li>${role}</li>`).join("");
+  $("#aboutPlaces").innerHTML = c.places.map((place) => `<div class="place"><p class="place-mark">${place.mark}</p><p class="place-name">${place.name}</p></div>`).join("");
   $("#heroImg").alt = c.altHero;
   $("#terryImg").alt = c.altTerry;
   $("#packImg").alt = c.altPack;

@@ -59,7 +59,7 @@ $("#form").addEventListener("submit", async (e) => {
     $("#form").hidden = true;
     $("#thanks").hidden = false;
   } catch {
-    $("#formErr").textContent = $("#lang").value === "en" ? "Couldn’t send that. Try again." : "发送失败，请再试一次。";
+    $("#formErr").textContent = $("#lang").value === "zh-HK" ? "未能發送，請再試一次。" : $("#lang").value === "zh-CN" ? "未能发送，请再试一次。" : "The form did not send. Please try again.";
     btn.disabled = false;
     btn.textContent = c.sample;
   }

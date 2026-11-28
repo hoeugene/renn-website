@@ -69,7 +69,7 @@ table { width: 100%; border-collapse: collapse; margin-top: 2rem; font-size: 0.9
 th, td { text-align: left; padding: 0.7rem 0.8rem 0.7rem 0; border-bottom: 1px solid color-mix(in srgb, var(--paper) 15%, transparent); }
 th { color: var(--sage); font-weight: 500; }
 .scroll { overflow-x: auto; }
-.steps { list-style: none; padding: 0; margin: 2.5rem 0 0; display: grid; gap: 1.6rem; }
+#about { border-top: 1px solid var(--line); }
 .step { position: relative; }
 .step-num { position: relative; width: 2.25rem; height: 2.25rem; display: grid; place-items: center; background: var(--haven); color: var(--paper); font-family: Outfit, sans-serif; }
 .step h3 { margin: 0.8rem 0 0; color: var(--haven); font-size: 1.15rem; }

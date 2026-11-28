@@ -1,6 +1,6 @@
 const COPY = {
   en: {
-    navSlipper: "What changes", navFoot: "Footprint", navMat: "Spec", sample: "Request a sample",
+    navSlipper: "What changes", navFoot: "Footprint", navMat: "Spec", navAbout: "About", sample: "Request a sample",
     heroKicker: "Hotel slippers", heroTitle: "Less waste in the room.",
     heroBody: "A recycled-cotton slipper for guests. No foam pad, no plastic bag. About 1 kg less CO₂ than the usual pair, at a similar price.",
     heroCarbon: "See the footprint",
@@ -25,6 +25,8 @@ const COPY = {
     matKicker: "Spec", matTitle: "The details.",
     specs: [["Upper and footbed", "Unbleached recycled cotton terry, 240–280 GSM"], ["Make", "Two layers, stitched or bonded. No foam inside."], ["Sole", "6 mm soft EVA, partly plant-based or recycled, with a grip"], ["Edge", "Recycled cotton binding"], ["Pack", "Paper band. Cartons. No plastic bag on each pair."], ["Price", "Close to a normal disposable slipper"]],
     matNote: "The mill’s paperwork for the recycled cotton comes with the sample.",
+    aboutKicker: "The company", aboutTitle: "About Renn",
+    aboutBody: "Built and designed by a team of designers and supply-chain specialists. Based in Hong Kong and Foshan.",
     sampleKicker: "Samples", sampleTitle: "Ask for a sample.",
     sampleBody: "A hotel name and an email. We’ll send a pair and a price.",
     gotIt: "Request received.", gotBody: "We’ll reply with a sample for this hotel.",
@@ -33,7 +35,7 @@ const COPY = {
     altHero: "Undyed cotton hotel slippers beside a linen bed", altTerry: "Close-up of recycled cotton terry", altPack: "Slippers held with a paper band"
   },
   "zh-CN": {
-    navSlipper: "少了什么", navFoot: "碳足迹", navMat: "规格", sample: "索取样品",
+    navSlipper: "少了什么", navFoot: "碳足迹", navMat: "规格", navAbout: "关于", sample: "索取样品",
     heroKicker: "酒店拖鞋", heroTitle: "客房里，少扔一点。",
     heroBody: "给客人的回收棉拖鞋。没有泡棉垫，也没有塑料袋。比常见的那双大约少 1 公斤二氧化碳，价格差不多。",
     heroCarbon: "看看碳足迹",
@@ -58,6 +60,8 @@ const COPY = {
     matKicker: "规格", matTitle: "具体参数。",
     specs: [["鞋面和脚底贴面", "未漂白回收棉毛圈，240–280 GSM"], ["做法", "两层，缝上或贴合。里面没有泡棉。"], ["鞋底", "6 毫米软 EVA，含一部分植物基或回收料，有防滑纹"], ["包边", "回收棉滚条"], ["包装", "纸腰封。整箱。每双没有塑料袋。"], ["价格", "接近普通一次性拖鞋"]],
     matNote: "回收棉的工厂文件，随样品一起给。",
+    aboutKicker: "公司", aboutTitle: "关于 Renn",
+    aboutBody: "由设计师和供应链团队建立并设计。我们在香港和佛山。",
     sampleKicker: "样品", sampleTitle: "要一双样品。",
     sampleBody: "酒店名字和邮箱。我们寄一双，并报一个价。",
     gotIt: "收到了。", gotBody: "我们会就这家酒店的样品回复。",
@@ -66,7 +70,7 @@ const COPY = {
     altHero: "床边的本色棉质酒店拖鞋", altTerry: "未漂白回收棉毛圈", altPack: "纸腰封包好的拖鞋"
   },
   "zh-HK": {
-    navSlipper: "少了什麼", navFoot: "碳足跡", navMat: "規格", sample: "索取樣板",
+    navSlipper: "少了什麼", navFoot: "碳足跡", navMat: "規格", navAbout: "關於", sample: "索取樣板",
     heroKicker: "酒店拖鞋", heroTitle: "客房裡，少扔一點。",
     heroBody: "給客人的回收棉拖鞋。沒有海綿墊，也沒有膠袋。比常見的那對大約少 1 公斤二氧化碳，價錢差不多。",
     heroCarbon: "看看碳足跡",
@@ -91,6 +95,8 @@ const COPY = {
     matKicker: "規格", matTitle: "具體參數。",
     specs: [["鞋面和鞋墊", "未漂白回收棉毛圈，240–280 GSM"], ["做法", "兩層，車縫或貼合。裡面沒有海綿。"], ["鞋底", "6 毫米軟 EVA，含一部分植物基或回收料，有防滑紋"], ["包邊", "回收棉滾條"], ["包裝", "紙腰帶。整箱。每對沒有膠袋。"], ["價錢", "接近普通即棄拖鞋"]],
     matNote: "回收棉的工廠文件，隨樣板一起給。",
+    aboutKicker: "公司", aboutTitle: "關於 Renn",
+    aboutBody: "由設計師和供應鏈團隊建立並設計。我們在香港和佛山。",
     sampleKicker: "樣板", sampleTitle: "要一對樣板。",
     sampleBody: "酒店名稱和電郵。我們寄一對，並報一個價。",
     gotIt: "收到了。", gotBody: "我們會就這家酒店的樣板回覆。",

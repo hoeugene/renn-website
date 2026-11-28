@@ -70,23 +70,24 @@ th, td { text-align: left; padding: 0.7rem 0.8rem 0.7rem 0; border-bottom: 1px s
 th { color: var(--sage); font-weight: 500; }
 .scroll { overflow-x: auto; }
 .about { background: var(--haven); color: var(--paper); }
-.about-grid { max-width: 72rem; margin: 0 auto; display: grid; }
-.about-copy { padding: 4rem 1.25rem; }
+.about-inner { max-width: 72rem; margin: 0 auto; padding: 4rem 1.25rem; }
 .about .kicker { color: var(--sage); }
-.about h2 { color: var(--paper); max-width: 10ch; font-size: clamp(2.2rem, 4vw, 3.2rem); }
-.about-copy p { max-width: 28rem; font-size: 1.15rem; color: color-mix(in srgb, var(--paper) 80%, transparent); }
-.about-roles { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; padding: 0; margin: 1.5rem 0 0; color: var(--sage); font-size: 0.95rem; }
-.about-places { display: grid; border-top: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); }
-.place { padding: 3rem 1.25rem; display: flex; flex-direction: column; justify-content: flex-end; }
-.place + .place { border-top: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); }
-.place-mark { font-family: Outfit, sans-serif; font-size: clamp(3rem, 6vw, 4.2rem); line-height: 1; }
-.place-name { margin-top: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; font-size: 0.8rem; color: var(--sage); }
-@media (min-width: 800px) {
-  .about-grid { grid-template-columns: 1fr 1fr; }
-  .about-copy { padding: 6rem 2rem; }
-  .about-places { grid-template-columns: 1fr 1fr; border-top: 0; border-left: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); }
-  .place { padding: 6rem 2rem; }
-  .place + .place { border-top: 0; border-left: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); }
+.about-top { display: grid; gap: 1.5rem; margin-top: 1rem; }
+.about h2 { color: var(--paper); max-width: 16ch; font-size: clamp(2.2rem, 4vw, 3.2rem); margin: 0; }
+.about-top p { max-width: 36rem; color: color-mix(in srgb, var(--paper) 82%, transparent); margin: 0; }
+.about-row { display: grid; margin-top: 3rem; border-top: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); }
+.about-cell { padding: 1.8rem 0; border-bottom: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); }
+.about-cell .label { letter-spacing: 0.18em; text-transform: uppercase; font-size: 0.75rem; color: var(--sage); margin: 0; }
+.about-cell h3 { margin: 0.7rem 0 0; font-size: 1.45rem; color: var(--paper); }
+.about-cell p { margin: 0.7rem 0 0; font-size: 0.95rem; color: color-mix(in srgb, var(--paper) 75%, transparent); }
+.about-mark { font-family: Outfit, sans-serif; font-size: clamp(2.6rem, 5vw, 3.4rem); line-height: 1; margin-top: 1.5rem; }
+@media (min-width: 900px) {
+  .about-inner { padding: 6rem 2rem; }
+  .about-top { grid-template-columns: 1.1fr 0.9fr; align-items: end; }
+  .about-row { grid-template-columns: repeat(4, 1fr); }
+  .about-cell { border-bottom: 0; border-right: 1px solid color-mix(in srgb, var(--paper) 18%, transparent); padding: 2rem 1.5rem 0 1.5rem; }
+  .about-cell:first-child { padding-left: 0; }
+  .about-cell:last-child { border-right: 0; }
 }
 .step { position: relative; }
 .step-num { position: relative; width: 2.25rem; height: 2.25rem; display: grid; place-items: center; background: var(--haven); color: var(--paper); font-family: Outfit, sans-serif; }

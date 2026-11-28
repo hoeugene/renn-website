@@ -25,9 +25,12 @@ const COPY = {
     matKicker: "Spec", matTitle: "The details.",
     specs: [["Upper and footbed", "Unbleached recycled cotton terry, 240–280 GSM"], ["Make", "Two layers, stitched or bonded. No foam inside."], ["Sole", "6 mm soft EVA, partly plant-based or recycled, with a grip"], ["Edge", "Recycled cotton binding"], ["Pack", "Paper band. Cartons. No plastic bag on each pair."], ["Price", "Close to a normal disposable slipper"]],
     matNote: "The mill’s paperwork for the recycled cotton comes with the sample.",
-    aboutKicker: "About", aboutTitle: "About Renn", aboutLead: "One team. Two cities.",
-    aboutBody: "Built and designed by designers and supply-chain specialists.",
-    roles: ["Designers", "Supply-chain specialists"],
+    aboutKicker: "About", aboutTitle: "About Renn", aboutLead: "Design and supply, already in practice.",
+    aboutBody: "Renn makes hotel slippers. Design comes from years inside multinational companies. Supply is a family footwear business: clients, factories, and the generation that built those relationships. We work from Hong Kong and Foshan.",
+    pillars: [
+      { kicker: "Design", title: "Eight years, multinational companies", detail: "Product design for large companies, applied to the thing a guest actually puts on." },
+      { kicker: "Supply", title: "A family business in shoes", detail: "More than ten years with clients and factories, in a business now in the next generation." }
+    ],
     places: [{ name: "Hong Kong", mark: "香港" }, { name: "Foshan", mark: "佛山" }],
     sampleKicker: "Samples", sampleTitle: "Ask for a sample.",
     sampleBody: "A hotel name and an email. We’ll send a pair and a price.",
@@ -62,9 +65,12 @@ const COPY = {
     matKicker: "规格", matTitle: "具体参数。",
     specs: [["鞋面和脚底贴面", "未漂白回收棉毛圈，240–280 GSM"], ["做法", "两层，缝上或贴合。里面没有泡棉。"], ["鞋底", "6 毫米软 EVA，含一部分植物基或回收料，有防滑纹"], ["包边", "回收棉滚条"], ["包装", "纸腰封。整箱。每双没有塑料袋。"], ["价格", "接近普通一次性拖鞋"]],
     matNote: "回收棉的工厂文件，随样品一起给。",
-    aboutKicker: "关于", aboutTitle: "关于 Renn", aboutLead: "一个团队。两座城市。",
-    aboutBody: "由设计师和供应链的人一起建立、一起设计。",
-    roles: ["设计师", "供应链"],
+    aboutKicker: "关于", aboutTitle: "关于 Renn", aboutLead: "设计和供应，都是本行。",
+    aboutBody: "Renn 做酒店拖鞋。设计来自多年为跨国公司做产品。供应是家族制鞋生意：客户、工厂，以及上一辈建立的这些关系。我们在香港和佛山。",
+    pillars: [
+      { kicker: "设计", title: "八年，跨国公司", detail: "给大公司做产品设计，用在客人真正穿上脚的东西上。" },
+      { kicker: "供应", title: "家族制鞋", detail: "十多年对接客户和工厂。生意传到下一代。" }
+    ],
     places: [{ name: "香港", mark: "Hong Kong" }, { name: "佛山", mark: "Foshan" }],
     sampleKicker: "样品", sampleTitle: "要一双样品。",
     sampleBody: "酒店名字和邮箱。我们寄一双，并报一个价。",
@@ -99,9 +105,12 @@ const COPY = {
     matKicker: "規格", matTitle: "具體參數。",
     specs: [["鞋面和鞋墊", "未漂白回收棉毛圈，240–280 GSM"], ["做法", "兩層，車縫或貼合。裡面沒有海綿。"], ["鞋底", "6 毫米軟 EVA，含一部分植物基或回收料，有防滑紋"], ["包邊", "回收棉滾條"], ["包裝", "紙腰帶。整箱。每對沒有膠袋。"], ["價錢", "接近普通即棄拖鞋"]],
     matNote: "回收棉的工廠文件，隨樣板一起給。",
-    aboutKicker: "關於", aboutTitle: "關於 Renn", aboutLead: "一個團隊。兩座城市。",
-    aboutBody: "由設計師和供應鏈的人一起建立、一起設計。",
-    roles: ["設計師", "供應鏈"],
+    aboutKicker: "關於", aboutTitle: "關於 Renn", aboutLead: "設計和供應，都是本行。",
+    aboutBody: "Renn 做酒店拖鞋。設計來自多年為跨國公司做產品。供應是家族製鞋生意：客戶、工廠，以及上一輩建立的這些關係。我們在香港和佛山。",
+    pillars: [
+      { kicker: "設計", title: "八年，跨國公司", detail: "給大公司做產品設計，用在客人真正穿上腳的東西上。" },
+      { kicker: "供應", title: "家族製鞋", detail: "十多年對接客戶和工廠。生意傳到下一代。" }
+    ],
     places: [{ name: "香港", mark: "Hong Kong" }, { name: "佛山", mark: "Foshan" }],
     sampleKicker: "樣板", sampleTitle: "要一對樣板。",
     sampleBody: "酒店名稱和電郵。我們寄一對，並報一個價。",

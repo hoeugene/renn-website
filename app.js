@@ -31,8 +31,8 @@ function render(lang) {
     </li>`).join("");
   $("#cuts").innerHTML = c.cuts.map(([t, d]) => `<article class="card"><h3>${t}</h3><p>${d}</p></article>`).join("");
   $("#specs").innerHTML = c.specs.map(([k, v]) => `<div class="spec"><dt>${k}</dt><dd>${v}</dd></div>`).join("");
-  $("#aboutRoles").innerHTML = c.roles.map((role) => `<li>${role}</li>`).join("");
-  $("#aboutPlaces").innerHTML = c.places.map((place) => `<div class="place"><p class="place-mark">${place.mark}</p><p class="place-name">${place.name}</p></div>`).join("");
+  $("#aboutRow").innerHTML = c.pillars.map((item) => `<article class="about-cell"><p class="label">${item.kicker}</p><h3>${item.title}</h3><p>${item.detail}</p></article>`).join("")
+    + c.places.map((place) => `<article class="about-cell"><p class="label">${place.name}</p><p class="about-mark">${place.mark}</p></article>`).join("");
   $("#heroImg").alt = c.altHero;
   $("#terryImg").alt = c.altTerry;
   $("#packImg").alt = c.altPack;

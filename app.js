@@ -22,7 +22,13 @@ function render(lang) {
     const map = { sample2: "sample", gotTitle: "gotIt", gotBody: "gotBody", propertyLabel: "property", emailLabel: "email", submit: "sample" };
     set(id, c[map[id] || id]);
   });
-  list($("#hotelPoints"), c.hotelPoints, "dot");
+  $("#steps").innerHTML = c.steps.map((step, i) => `
+    <li class="step">
+      ${i < c.steps.length - 1 ? '<span class="step-line" aria-hidden="true"></span>' : ""}
+      <span class="step-num">${i + 1}</span>
+      <h3>${step.title}</h3>
+      <p>${step.detail}</p>
+    </li>`).join("");
   $("#cuts").innerHTML = c.cuts.map(([t, d]) => `<article class="card"><h3>${t}</h3><p>${d}</p></article>`).join("");
   $("#specs").innerHTML = c.specs.map(([k, v]) => `<div class="spec"><dt>${k}</dt><dd>${v}</dd></div>`).join("");
   $("#heroImg").alt = c.altHero;

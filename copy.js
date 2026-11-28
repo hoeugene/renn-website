@@ -16,7 +16,12 @@ const COPY = {
     carbonBody: "A usual pair is new polyester, a foam pad, and a plastic bag. Leave those out and you save about 1 kg of CO₂. The sole is similar either way, so it is not part of the saving.",
     carbonUnit: "per pair", carbonScale: "An 80-room hotel, fairly full, is about 20 tonnes a year.",
     hotelKicker: "Ordering", hotelTitle: "Simple to try.",
-    hotelPoints: ["Ask for a sample before you order a carton.", "Add your hotel’s name, or leave it plain.", "The price sits next to a normal disposable slipper.", "A closed slipper for rooms and spas, not a flip-flop."],
+    steps: [
+      { title: "Ask for a sample", detail: "Hotel name and an email." },
+      { title: "We send a pair", detail: "And a price next to a normal slipper." },
+      { title: "Choose the finish", detail: "Your name on it, or plain." },
+      { title: "Order a carton", detail: "When the pair is right." }
+    ],
     matKicker: "Spec", matTitle: "The details.",
     specs: [["Upper and footbed", "Unbleached recycled cotton terry, 240–280 GSM"], ["Make", "Two layers, stitched or bonded. No foam inside."], ["Sole", "6 mm soft EVA, partly plant-based or recycled, with a grip"], ["Edge", "Recycled cotton binding"], ["Pack", "Paper band. Cartons. No plastic bag on each pair."], ["Price", "Close to a normal disposable slipper"]],
     matNote: "The mill’s paperwork for the recycled cotton comes with the sample.",
@@ -44,7 +49,12 @@ const COPY = {
     carbonBody: "常见的是新涤纶、一块泡棉、一个塑料袋。这些拿掉，大约少 1 公斤。鞋底两边差不多，不算进去。",
     carbonUnit: "每双", carbonScale: "80 间房、住得比较满，一年大约 20 吨。",
     hotelKicker: "怎么订", hotelTitle: "先试再订。",
-    hotelPoints: ["下箱货之前，先要样品。", "可以印酒店名字，也可以不印。", "价格接近普通一次性拖鞋。", "客房和水疗用的包头拖鞋，不是人字拖。"],
+    steps: [
+      { title: "要样品", detail: "酒店名字和邮箱。" },
+      { title: "我们寄一双", detail: "价格接近普通拖鞋。" },
+      { title: "选鞋面", detail: "印名字，或不印。" },
+      { title: "下箱货", detail: "合适再订。" }
+    ],
     matKicker: "规格", matTitle: "具体参数。",
     specs: [["鞋面和脚底贴面", "未漂白回收棉毛圈，240–280 GSM"], ["做法", "两层，缝上或贴合。里面没有泡棉。"], ["鞋底", "6 毫米软 EVA，含一部分植物基或回收料，有防滑纹"], ["包边", "回收棉滚条"], ["包装", "纸腰封。整箱。每双没有塑料袋。"], ["价格", "接近普通一次性拖鞋"]],
     matNote: "回收棉的工厂文件，随样品一起给。",
@@ -72,7 +82,12 @@ const COPY = {
     carbonBody: "常見的是新聚酯、一塊海綿、一個膠袋。這些拿掉，大約少 1 公斤。鞋底兩邊差不多，不算進去。",
     carbonUnit: "每對", carbonScale: "80 間房、住得比較滿，一年大約 20 噸。",
     hotelKicker: "怎樣訂", hotelTitle: "先試再訂。",
-    hotelPoints: ["落箱貨之前，先要樣板。", "可以印酒店名字，也可以不印。", "價錢接近普通即棄拖鞋。", "客房和水療用的包頭拖鞋，不是人字拖。"],
+    steps: [
+      { title: "要樣板", detail: "酒店名稱和電郵。" },
+      { title: "我們寄一對", detail: "價錢接近普通拖鞋。" },
+      { title: "選鞋面", detail: "印名字，或不印。" },
+      { title: "落箱貨", detail: "合適再訂。" }
+    ],
     matKicker: "規格", matTitle: "具體參數。",
     specs: [["鞋面和鞋墊", "未漂白回收棉毛圈，240–280 GSM"], ["做法", "兩層，車縫或貼合。裡面沒有海綿。"], ["鞋底", "6 毫米軟 EVA，含一部分植物基或回收料，有防滑紋"], ["包邊", "回收棉滾條"], ["包裝", "紙腰帶。整箱。每對沒有膠袋。"], ["價錢", "接近普通即棄拖鞋"]],
     matNote: "回收棉的工廠文件，隨樣板一起給。",

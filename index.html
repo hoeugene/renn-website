@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Renn — terry hotel slippers for hotels and spas</title>
-  <meta name="description" content="Recycled terry hotel slippers with no foam insert and no individual polybag. About 1 kg CO₂e less per pair." />
+  <title>Renn — less waste in the room</title>
+  <meta name="description" content="A recycled-cotton hotel slipper. No foam pad, no plastic bag. About 1 kg less CO₂ than the usual pair." />
   <link rel="icon" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -35,7 +35,6 @@
       <div>
         <p class="kicker" id="heroKicker"></p>
         <h1 id="heroTitle"></h1>
-        <ul class="points" id="heroPoints"></ul>
         <p id="heroBody"></p>
         <div class="row">
           <a id="sample2" class="btn" href="#sample-form"></a>
@@ -45,14 +44,18 @@
       <figure><img id="heroImg" alt="" /></figure>
     </section>
     <section class="paper" id="product">
-      <div class="wrap split">
-        <figure><img id="terryImg" alt="" /></figure>
-        <div>
-          <p class="kicker" id="pairKicker"></p>
-          <h2 id="pairTitle"></h2>
-          <p id="pairBody"></p>
-          <ul class="points" id="pairPoints"></ul>
-        </div>
+      <div class="wrap">
+        <p class="kicker" id="outKicker"></p>
+        <h2 id="outTitle"></h2>
+        <div class="cards" id="cuts"></div>
+      </div>
+    </section>
+    <section class="wrap split">
+      <figure><img id="terryImg" alt="" /></figure>
+      <div>
+        <p class="kicker" id="softKicker"></p>
+        <h2 id="softTitle"></h2>
+        <p id="softBody"></p>
       </div>
     </section>
     <section class="carbon" id="footprint">
@@ -63,15 +66,12 @@
         <p class="big">~1 kg</p>
         <p id="carbonUnit"></p>
         <p class="fine" id="carbonScale"></p>
-        <div class="cards" id="cuts"></div>
-        <div class="scroll"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
       </div>
     </section>
     <section class="wrap split">
       <div>
         <p class="kicker" id="hotelKicker"></p>
         <h2 id="hotelTitle"></h2>
-        <p id="hotelBody"></p>
         <ul class="dots" id="hotelPoints"></ul>
       </div>
       <figure><img id="packImg" alt="" /></figure>

@@ -18,24 +18,12 @@ function render(lang) {
   document.documentElement.lang = lang === "zh-CN" ? "zh-Hans" : lang === "zh-HK" ? "zh-Hant-HK" : "en";
   localStorage.setItem("renn-lang", lang);
   const set = (id, text) => { const n = document.getElementById(id); if (n) n.textContent = text; };
-  ["navSlipper","navFoot","navMat","sample","sample2","heroKicker","heroTitle","heroBody","heroCarbon","pairKicker","pairTitle","pairBody","carbonKicker","carbonTitle","carbonBody","carbonUnit","carbonScale","hotelKicker","hotelTitle","hotelBody","matKicker","matTitle","matNote","sampleKicker","sampleTitle","sampleBody","gotTitle","gotBody","propertyLabel","emailLabel","elseLabel","optional","footer","submit"].forEach((id) => {
+  ["navSlipper","navFoot","navMat","sample","sample2","heroKicker","heroTitle","heroBody","heroCarbon","outKicker","outTitle","softKicker","softTitle","softBody","carbonKicker","carbonTitle","carbonBody","carbonUnit","carbonScale","hotelKicker","hotelTitle","matKicker","matTitle","matNote","sampleKicker","sampleTitle","sampleBody","gotTitle","gotBody","propertyLabel","emailLabel","elseLabel","optional","footer","submit"].forEach((id) => {
     const map = { sample2: "sample", gotTitle: "gotIt", gotBody: "gotBody", propertyLabel: "property", emailLabel: "email", submit: "sample" };
     set(id, c[map[id] || id]);
   });
-  const title = $("#heroTitle");
-  title.innerHTML = "";
-  c.heroTitle.split(/(?<=[。.])\s*/).filter(Boolean).forEach((line) => {
-    const span = document.createElement("span");
-    span.style.display = "block";
-    span.textContent = line;
-    title.append(span);
-  });
-  list($("#heroPoints"), c.heroPoints);
-  list($("#pairPoints"), c.pairPoints);
   list($("#hotelPoints"), c.hotelPoints, "dot");
   $("#cuts").innerHTML = c.cuts.map(([t, d]) => `<article class="card"><h3>${t}</h3><p>${d}</p></article>`).join("");
-  $("#thead").innerHTML = c.tableHead.map((h) => `<th>${h}</th>`).join("");
-  $("#tbody").innerHTML = c.table.map((row) => `<tr>${row.map((cell) => `<td>${cell}</td>`).join("")}</tr>`).join("");
   $("#specs").innerHTML = c.specs.map(([k, v]) => `<div class="spec"><dt>${k}</dt><dd>${v}</dd></div>`).join("");
   $("#heroImg").alt = c.altHero;
   $("#terryImg").alt = c.altTerry;

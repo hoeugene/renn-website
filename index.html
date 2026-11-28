@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Renn — soft terry hotel slippers</title>
+  <meta name="description" content="Hotel slippers in recycled terry, with no foam pad and a paper band instead of a plastic bag." />
+  <link rel="icon" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500&family=Source+Sans+3:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="Renn"><span class="mark">R</span><span class="logo-word">Renn</span></a>
+      <nav>
+        <a id="navSlipper" href="#product"></a>
+        <a id="navFoot" href="#footprint"></a>
+        <a id="navMat" href="#materials"></a>
+      </nav>
+      <div class="actions">
+        <select id="lang" aria-label="Language">
+          <option value="en">English</option>
+          <option value="zh-CN">简体中文</option>
+          <option value="zh-HK">繁體中文</option>
+        </select>
+        <a id="sample" class="btn" href="#sample-form"></a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="wrap hero" id="top">
+      <div>
+        <p class="kicker" id="heroKicker"></p>
+        <h1 id="heroTitle"></h1>
+        <p id="heroBody"></p>
+        <div class="row">
+          <a id="sample2" class="btn" href="#sample-form"></a>
+          <a id="heroCarbon" class="btn ghost" href="#footprint"></a>
+        </div>
+      </div>
+      <figure><img id="heroImg" alt="" /></figure>
+    </section>
+    <section class="paper" id="product">
+      <div class="wrap split">
+        <figure><img id="terryImg" alt="" /></figure>
+        <div>
+          <p class="kicker" id="pairKicker"></p>
+          <h2 id="pairTitle"></h2>
+          <p id="pairBody"></p>
+          <ul class="points" id="pairPoints"></ul>
+        </div>
+      </div>
+    </section>
+    <section class="carbon" id="footprint">
+      <div class="wrap">
+        <p class="kicker" id="carbonKicker"></p>
+        <h2 id="carbonTitle"></h2>
+        <p class="muted" id="carbonBody"></p>
+        <p class="big">~1 kg</p>
+        <p id="carbonUnit"></p>
+        <p class="fine" id="carbonScale"></p>
+        <div class="cards" id="cuts"></div>
+        <div class="scroll"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div>
+      </div>
+    </section>
+    <section class="wrap split">
+      <div>
+        <p class="kicker" id="hotelKicker"></p>
+        <h2 id="hotelTitle"></h2>
+        <p id="hotelBody"></p>
+        <ul class="dots" id="hotelPoints"></ul>
+      </div>
+      <figure><img id="packImg" alt="" /></figure>
+    </section>
+    <section class="mist" id="materials">
+      <div class="wrap">
+        <p class="kicker" id="matKicker"></p>
+        <h2 id="matTitle"></h2>
+        <dl id="specs"></dl>
+        <p class="note" id="matNote"></p>
+      </div>
+    </section>
+    <section class="wrap split" id="sample-form">
+      <div>
+        <p class="kicker" id="sampleKicker"></p>
+        <h2 id="sampleTitle"></h2>
+        <p id="sampleBody"></p>
+      </div>
+      <div>
+        <div class="thanks" id="thanks" hidden>
+          <h2 id="gotTitle"></h2>
+          <p id="gotBody"></p>
+        </div>
+        <form id="form">
+          <label><span id="propertyLabel"></span><input required name="property" autocomplete="organization" /></label>
+          <label><span id="emailLabel"></span><input required type="email" name="email" autocomplete="email" /></label>
+          <label><span><span id="elseLabel"></span> <span id="optional"></span></span><textarea name="message" rows="3"></textarea></label>
+          <button class="btn" id="submit" type="submit"></button>
+          <p class="err" id="formErr"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="foot">
+      <span class="logo"><span class="mark">R</span><span class="logo-word">Renn</span></span>
+      <span id="footer"></span>
+    </div>
+  </footer>
+  <script src="images.js"></script>
+  <script src="copy.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

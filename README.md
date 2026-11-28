@@ -1,5 +1,19 @@
 # Renn website
 
-Static site for Cloudflare Pages.
+Static site. Edit these files in GitHub or any editor. No Grok project, no Node build.
 
-Framework preset: None. Build command: empty. Output directory: `/`.
+- `index.html` — page structure
+- `styles.css` — look
+- `copy.js` — English, Simplified Chinese, Hong Kong Traditional
+- `app.js` — language menu and form behavior
+- `images.js` — photos
+
+Sample form posts to Formspree (`mwlowzja`).
+
+## Cloudflare Pages
+
+Connect this repo. Build command: leave empty. Output directory: `/`.
+
+## Netlify
+
+Connect this repo. `netlify.toml` already sets publish to the repo root and no build command.
